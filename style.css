@@ -1,0 +1,41 @@
+body{
+    display: flex;
+    flex-direction: column;
+}
+.box {
+  width: 200px;
+  height: 200px;
+  display: inline-block;
+  vertical-align: top;
+}
+
+
+.caixaazul {
+  background-color: cadetblue;
+  border: 10px solid black;
+  padding: 20px;
+  margin: 0;
+  top: 0;
+  left: 0;
+}
+
+
+.caixaamarela {
+  background-color: gold;
+  border-top: 20px solid black;
+  border-bottom: 20px solid black;
+  border-left: 10px solid black;
+  border-right: 10px solid black;
+  margin: 0;
+  top: 200px;
+  left: 200px;
+  margin-left: 259px;
+}
+
+
+.caixavermelha {
+  background-color: indianred;
+  border: 10px solid black;
+  margin: 0;
+  margin-left: 40px;
+}
